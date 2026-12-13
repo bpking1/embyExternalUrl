@@ -10,7 +10,7 @@ const strHead = {
   xUAs: {
     seekBug: ["Infuse", "VidHub", "SenPlayer"],
     clientsPC: ["EmbyTheater"],
-    clients3rdParty: ["Fileball", "Infuse", "SenPlayer", "VidHub"],
+    clients3rdParty: ["Fileball", "Infuse", "SenPlayer", "VidHub", "RosyPlay"],
     player3rdParty: ["dandanplay", "VLC", "MXPlayer", "PotPlayer"],
     blockDownload: ["Infuse-Download"],
     infuse: {
