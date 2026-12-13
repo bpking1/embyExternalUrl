@@ -18,6 +18,7 @@
 03. Infuse-Download/8.0.2
 04. SenPlayer/4.0.8
 05. VidHub/1.7.6
+06. RosyPlay/1.0.0
 
 // 3rd party Player
 01. dandanplay/android 4.1.0
